@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0e131f;
+  color: #f2f5fc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+main {
+  width: min(900px, 100%);
+  background: #141b2f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 2.7vw, 3rem);
+}
+
+p {
+  color: #cbd5eb;
+  line-height: 1.7;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.upload {
+  margin: 24px 0;
+}
+
+.upload h2 {
+  margin-bottom: 12px;
+}
+
+.upload input[type="file"] {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #0f1726;
+  color: #f2f5fc;
+  margin-bottom: 16px;
+}
+
+.audio-preview {
+  max-width: 100%;
+  margin-bottom: 12px;
+}
+
+.audio-preview audio {
+  width: 100%;
+  border-radius: 18px;
+  background: black;
+}
+
+.upload-note {
+  color: #99a8c8;
+  margin: 0;
+}
+
+#startButton {
+  background: #4f81ff;
+  color: white;
+}
+
+#stopButton {
+  background: #ff5f6d;
+  color: white;
+}
+
+#clearButton {
+  background: #2f384f;
+  color: #f2f5fc;
+}
+
+.status {
+  margin-bottom: 18px;
+}
+
+.transcript {
+  margin-top: 16px;
+}
+
+.transcript-box {
+  min-height: 240px;
+  border-radius: 18px;
+  background: #0d1220;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 20px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.notes {
+  margin-top: 22px;
+  font-size: 0.95rem;
+  color: #99a8c8;
+}
+
+@media (max-width: 620px) {
+  .controls {
+    flex-direction: column;
+  }
+}
